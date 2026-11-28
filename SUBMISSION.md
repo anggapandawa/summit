@@ -55,7 +55,7 @@ Redis (Devvit)
 - App listing: `https://developers.reddit.com/apps/summit-daily-game`
 - Demo post: _(link post Reddit di subreddit test, <200 member, publik)_
 - Video demo (opsional, <1 menit): _(link YouTube/Vimeo publik)_
-- Public repo (opsional): _(link GitHub — perlu push dulu, lihat catatan)_
+- Public repo (opsional): https://github.com/anggapandawa/summit (public, pushed 28 Nov 2026)
 
 ---
 
@@ -140,9 +140,8 @@ Rules mewajibkan demo post di **subreddit publik dengan <200 member**
    - **App listing:** `https://developers.reddit.com/apps/summit-daily-game`
    - **Demo post:** link post Reddit dari langkah 4.
    - **Video:** link YouTube (opsional tapi disarankan).
-   - **Public repo:** kosongkan dulu kalau belum push ke GitHub
-     (opsional; repo bisa di-push nanti dengan token 'Muse Push' yang
-     sama seperti proyek lain — jangan push kredensial apa pun).
+   - **Public repo:** https://github.com/anggapandawa/summit
+     (opsional; sudah di-push 28 Nov 2026 — jangan push kredensial apa pun).
    - **README.md:** sudah ada di root app (`README.md` di folder proyek).
 3. Submit **sebelum 9 Des 2026 09:00 WIB**. Draft bisa disimpan dulu dan
    diedit sampai deadline.
